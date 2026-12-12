@@ -1,0 +1,17 @@
+{
+  "schema": 1,
+  "name": {
+    "zh-CN": "セレンディア Live2D 角色包",
+    "en": "Serendia Live2D Character Pack",
+    "ja": "セレンディア Live2D キャラパック"
+  },
+  "description": "Fan-made watercolor Live2D character pack of Serendia (ブラウンダスト / Brown Dust), 33 parts, non-commercial.",
+  "author": "kiriya55",
+  "license": "CC-BY-NC-ND-4.0 (fan derivative, non-commercial only)",
+  "characters": [
+    {
+      "id": "serendia",
+      "pack": "characters/serendia/pack.json"
+    }
+  ]
+}
