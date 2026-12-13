@@ -1,7 +1,7 @@
 {
   "schema": 2,
   "modelName": "セレンディア Serendia · 34-part rig (refined eyes/mouth + separated back skirt)",
-  "version": "1.6.0",
+  "version": "1.6.1",
   "headPivot": [
     576,
     330.08
@@ -56,7 +56,7 @@
       "zIndex": 1,
       "pivot": [
         576,
-        610
+        430.03
       ],
       "meshCols": 14,
       "meshRows": 16,
