@@ -1,6 +1,6 @@
 # セレンディア Live2D 角色包 (Serendia)
 
-水彩风格二创 Live2D 角色包，34 件拆层，支持转头、视线追踪、眨眼与口型同步。
+水彩风格二创 Live2D 角色包，38 件拆层，支持转头、视线追踪、眨眼与口型同步。
 基于 [LangCore Live2D Studio](https://github.com/Misakago/langcore-live2d-studio) 零部署 GitHub 包格式。
 
 ## 使用
@@ -22,4 +22,4 @@ https://langcore-live2d-studio.togetherconsider.workers.dev/?pkg=kiriya55/langco
 - `langcore.json` — 包清单
 - `characters/serendia/pack.json` — 角色注册
 - `characters/serendia/rig.json` — 骨骼/部件定义（schema 2，画布 1152×1536）
-- `characters/serendia/parts/` — 34 件透明 PNG 部件
+- `characters/serendia/parts/` — 38 件透明 PNG 部件

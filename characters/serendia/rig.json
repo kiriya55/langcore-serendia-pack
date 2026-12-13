@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "modelName": "セレンディア Serendia · 34-part rig (refined eyes/mouth + separated back skirt)",
-  "version": "1.6.6",
+  "modelName": "セレンディア Serendia · 38-part rig (toggleable gloves/stockings/shoes + smooth 4-layer mouth)",
+  "version": "1.7.0",
   "headPivot": [
     576,
     330.08
@@ -93,11 +93,33 @@
       "opacity": 1
     },
     {
+      "id": "glove_R",
+      "name": "Right Glove",
+      "nameZh": "右手套",
+      "group": "body",
+      "pivot": [
+        480,
+        407.67
+      ],
+      "meshCols": 8,
+      "meshRows": 10,
+      "src": "parts/glove_R.png",
+      "bounds": {
+        "x": 224,
+        "y": 596,
+        "w": 210,
+        "h": 201
+      },
+      "visible": true,
+      "opacity": 1,
+      "zIndex": 3
+    },
+    {
       "id": "arm_L",
       "name": "Left Arm",
       "nameZh": "左臂",
       "group": "body",
-      "zIndex": 3,
+      "zIndex": 4,
       "pivot": [
         672,
         407.67
@@ -115,11 +137,33 @@
       "opacity": 1
     },
     {
+      "id": "glove_L",
+      "name": "Left Glove",
+      "nameZh": "左手套",
+      "group": "body",
+      "pivot": [
+        672,
+        407.67
+      ],
+      "meshCols": 8,
+      "meshRows": 10,
+      "src": "parts/glove_L.png",
+      "bounds": {
+        "x": 718,
+        "y": 596,
+        "w": 208,
+        "h": 201
+      },
+      "visible": true,
+      "opacity": 1,
+      "zIndex": 5
+    },
+    {
       "id": "body_inner",
       "name": "Body, Dress & Legs",
       "nameZh": "躯干、裙装与腿",
       "group": "body",
-      "zIndex": 4,
+      "zIndex": 6,
       "pivot": [
         576,
         430.03
@@ -137,11 +181,55 @@
       "opacity": 1
     },
     {
+      "id": "stockings",
+      "name": "Stockings",
+      "nameZh": "丝袜",
+      "group": "body",
+      "pivot": [
+        576,
+        430.03
+      ],
+      "meshCols": 12,
+      "meshRows": 20,
+      "src": "parts/stockings.png",
+      "bounds": {
+        "x": 399,
+        "y": 859,
+        "w": 350,
+        "h": 540
+      },
+      "visible": true,
+      "opacity": 1,
+      "zIndex": 7
+    },
+    {
+      "id": "shoes",
+      "name": "Shoes",
+      "nameZh": "鞋子",
+      "group": "body",
+      "pivot": [
+        576,
+        430.03
+      ],
+      "meshCols": 8,
+      "meshRows": 8,
+      "src": "parts/shoes.png",
+      "bounds": {
+        "x": 495,
+        "y": 1324,
+        "w": 162,
+        "h": 163
+      },
+      "visible": true,
+      "opacity": 1,
+      "zIndex": 8
+    },
+    {
       "id": "face_base",
       "name": "Face Base",
       "nameZh": "脸模",
       "group": "head",
-      "zIndex": 5,
+      "zIndex": 9,
       "pivot": [
         576,
         330.08
@@ -163,7 +251,7 @@
       "name": "Nose",
       "nameZh": "鼻",
       "group": "face",
-      "zIndex": 6,
+      "zIndex": 10,
       "pivot": [
         576,
         289.32
@@ -185,7 +273,7 @@
       "name": "Right Sclera",
       "nameZh": "右眼白",
       "group": "face",
-      "zIndex": 7,
+      "zIndex": 11,
       "pivot": [
         539.84,
         265.64
@@ -207,7 +295,7 @@
       "name": "Left Sclera",
       "nameZh": "左眼白",
       "group": "face",
-      "zIndex": 8,
+      "zIndex": 12,
       "pivot": [
         612.16,
         265.64
@@ -229,7 +317,7 @@
       "name": "Right Iris",
       "nameZh": "右虹膜",
       "group": "face",
-      "zIndex": 9,
+      "zIndex": 13,
       "pivot": [
         539.84,
         265.64
@@ -252,7 +340,7 @@
       "name": "Left Iris",
       "nameZh": "左虹膜",
       "group": "face",
-      "zIndex": 10,
+      "zIndex": 14,
       "pivot": [
         612.16,
         265.64
@@ -275,7 +363,7 @@
       "name": "Right Highlight",
       "nameZh": "右眼高光",
       "group": "face",
-      "zIndex": 11,
+      "zIndex": 15,
       "pivot": [
         539.84,
         265.64
@@ -298,7 +386,7 @@
       "name": "Left Highlight",
       "nameZh": "左眼高光",
       "group": "face",
-      "zIndex": 12,
+      "zIndex": 16,
       "pivot": [
         612.16,
         265.64
@@ -321,7 +409,7 @@
       "name": "Right Sub Highlight",
       "nameZh": "右眼副高光",
       "group": "face",
-      "zIndex": 13,
+      "zIndex": 17,
       "pivot": [
         539.84,
         265.64
@@ -344,7 +432,7 @@
       "name": "Left Sub Highlight",
       "nameZh": "左眼副高光",
       "group": "face",
-      "zIndex": 14,
+      "zIndex": 18,
       "pivot": [
         612.16,
         265.64
@@ -367,7 +455,7 @@
       "name": "Right Lower Lashes",
       "nameZh": "右下睫毛",
       "group": "face",
-      "zIndex": 15,
+      "zIndex": 19,
       "pivot": [
         539.84,
         265.64
@@ -389,7 +477,7 @@
       "name": "Left Lower Lashes",
       "nameZh": "左下睫毛",
       "group": "face",
-      "zIndex": 16,
+      "zIndex": 20,
       "pivot": [
         612.16,
         265.64
@@ -411,7 +499,7 @@
       "name": "Right Upper Lashes",
       "nameZh": "右上睫毛",
       "group": "face",
-      "zIndex": 17,
+      "zIndex": 21,
       "pivot": [
         539.84,
         265.64
@@ -433,7 +521,7 @@
       "name": "Left Upper Lashes",
       "nameZh": "左上睫毛",
       "group": "face",
-      "zIndex": 18,
+      "zIndex": 22,
       "pivot": [
         612.16,
         265.64
@@ -455,7 +543,7 @@
       "name": "Right Eyelid Crease",
       "nameZh": "右双眼皮线",
       "group": "face",
-      "zIndex": 19,
+      "zIndex": 23,
       "pivot": [
         539.84,
         265.64
@@ -477,7 +565,7 @@
       "name": "Left Eyelid Crease",
       "nameZh": "左双眼皮线",
       "group": "face",
-      "zIndex": 20,
+      "zIndex": 24,
       "pivot": [
         612.16,
         265.64
@@ -499,7 +587,7 @@
       "name": "Right Closed Eye",
       "nameZh": "右闭眼",
       "group": "face",
-      "zIndex": 21,
+      "zIndex": 25,
       "pivot": [
         539.84,
         265.64
@@ -521,7 +609,7 @@
       "name": "Left Closed Eye",
       "nameZh": "左闭眼",
       "group": "face",
-      "zIndex": 22,
+      "zIndex": 26,
       "pivot": [
         612.16,
         265.64
@@ -543,7 +631,7 @@
       "name": "Mouth Cavity",
       "nameZh": "口腔",
       "group": "face",
-      "zIndex": 23,
+      "zIndex": 27,
       "pivot": [
         576,
         313.64
@@ -565,7 +653,7 @@
       "name": "Tongue",
       "nameZh": "舌",
       "group": "face",
-      "zIndex": 24,
+      "zIndex": 28,
       "pivot": [
         576,
         313.64
@@ -588,7 +676,7 @@
       "name": "Upper Teeth",
       "nameZh": "上牙",
       "group": "face",
-      "zIndex": 25,
+      "zIndex": 29,
       "pivot": [
         576,
         313.64
@@ -611,7 +699,7 @@
       "name": "Open Lips",
       "nameZh": "张口唇线",
       "group": "face",
-      "zIndex": 26,
+      "zIndex": 30,
       "pivot": [
         576,
         313.64
@@ -633,7 +721,7 @@
       "name": "Pout Lips",
       "nameZh": "嘟嘴",
       "group": "face",
-      "zIndex": 27,
+      "zIndex": 31,
       "pivot": [
         576,
         313.64
@@ -655,7 +743,7 @@
       "name": "Closed Mouth",
       "nameZh": "闭嘴线",
       "group": "face",
-      "zIndex": 28,
+      "zIndex": 32,
       "pivot": [
         576,
         313.64
@@ -677,7 +765,7 @@
       "name": "Right Brow",
       "nameZh": "右眉",
       "group": "face",
-      "zIndex": 29,
+      "zIndex": 33,
       "pivot": [
         537.21,
         235.4
@@ -699,7 +787,7 @@
       "name": "Left Brow",
       "nameZh": "左眉",
       "group": "face",
-      "zIndex": 30,
+      "zIndex": 34,
       "pivot": [
         613.48,
         235.4
@@ -721,7 +809,7 @@
       "name": "Right Side Hair",
       "nameZh": "右侧鬓发",
       "group": "hair",
-      "zIndex": 31,
+      "zIndex": 35,
       "pivot": [
         537.21,
         157.81
@@ -743,7 +831,7 @@
       "name": "Left Side Hair",
       "nameZh": "左侧鬓发",
       "group": "hair",
-      "zIndex": 32,
+      "zIndex": 36,
       "pivot": [
         614.14,
         157.81
@@ -765,7 +853,7 @@
       "name": "Front Bangs",
       "nameZh": "前刘海",
       "group": "hair",
-      "zIndex": 33,
+      "zIndex": 37,
       "pivot": [
         576,
         170.3
